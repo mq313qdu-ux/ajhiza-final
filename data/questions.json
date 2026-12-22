@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "dev-1-q001",
+    "lectureId": "dev-1",
+    "text": "The transducer converts electrical energy into mechanical sound waves during:",
+    "options": [
+      "Reception",
+      "Image display",
+      "Transmission",
+      "Image storage"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-1-q002",
+    "lectureId": "dev-1",
+    "text": "When pressure is applied to a crystal and it generates an electric charge, this is called the:",
+    "options": [
+      "Converse piezoelectric effect",
+      "Doppler effect",
+      "Direct piezoelectric effect",
+      "Photoelectric effect"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-1-q003",
+    "lectureId": "dev-1",
+    "text": "The direct piezoelectric effect is used during:",
+    "options": [
+      "Transmission",
+      "Reception",
+      "Image storage",
+      "Power supply"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-1-q004",
+    "lectureId": "dev-1",
+    "text": "When an electric voltage applied across the crystal changes its thickness and produces sound waves, this is called the:",
+    "options": [
+      "Direct piezoelectric effect",
+      "Converse (reverse) piezoelectric effect",
+      "Doppler effect",
+      "Compton effect"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-1-q005",
+    "lectureId": "dev-1",
+    "text": "PZT belongs to the group of:",
+    "options": [
+      "Synthetic ferroelectric ceramics",
+      "Natural liquid crystals",
+      "Pure metal alloys (copper)",
+      "Soft rubber plastic polymers"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-1-q006",
+    "lectureId": "dev-1",
+    "text": "The fundamental operating frequency (f₀) of the crystal is given by:",
+    "options": [
+      "f₀ = c × d",
+      "f₀ = 2d / c",
+      "f₀ = c / 2d",
+      "f₀ = d − c"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-1-q007",
+    "lectureId": "dev-1",
+    "text": "In the equation f₀ = c / 2d, the symbol (c) is the:",
+    "options": [
+      "Thickness of the crystal",
+      "Number of elements in the probe",
+      "Speed of sound in the piezoelectric material",
+      "Length of the cable"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-1-q008",
+    "lectureId": "dev-1",
+    "text": "Thinner crystals produce:",
+    "options": [
+      "Higher frequencies and better resolution",
+      "Lower frequencies and deeper penetration",
+      "No change in the frequency",
+      "Ionizing radiation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-1-q009",
+    "lectureId": "dev-1",
+    "text": "Which crystals produce lower frequencies with better penetration but lower resolution?",
+    "options": [
+      "Thinner crystals",
+      "Thicker crystals",
+      "Broken crystals",
+      "Liquid crystals"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-1-q010",
+    "lectureId": "dev-1",
+    "text": "Which component controls pulse length and axial resolution?",
+    "options": [
+      "Matching layer",
+      "Backing material",
+      "Acoustic lens",
+      "Protective housing"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-1-q011",
+    "lectureId": "dev-1",
+    "text": "Which layer reduces the impedance mismatch at the skin boundary?",
+    "options": [
+      "Backing layer",
+      "Protective housing",
+      "Matching layer",
+      "Cable"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-1-q012",
+    "lectureId": "dev-1",
+    "text": "The matching layer is positioned on the:",
+    "options": [
+      "Front face of the crystal",
+      "Rear face of the crystal",
+      "Inside of the cable",
+      "Screen of the machine"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-1-q013",
+    "lectureId": "dev-1",
+    "text": "Which component focuses the sound beam in the elevation plane?",
+    "options": [
+      "Backing layer",
+      "Cable",
+      "Acoustic lens",
+      "Electrical shielding"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-1-q014",
+    "lectureId": "dev-1",
+    "text": "The protective housing and cable of the transducer provides:",
+    "options": [
+      "Electrical shielding",
+      "Structural support",
+      "Signal transport",
+      "All of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "dev-1-q015",
+    "lectureId": "dev-1",
+    "text": "The backing (damping) material is attached to the:",
+    "options": [
+      "Patient's skin, under the gel",
+      "Rear face of the piezoelectric element",
+      "Screen of the ultrasound machine",
+      "Outer surface of the acoustic gel"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-1-q016",
+    "lectureId": "dev-1",
+    "text": "The acoustic impedance (Z) of the matching layer is:",
+    "options": [
+      "Much higher than that of PZT",
+      "Intermediate between PZT and human tissue",
+      "Lower than that of air",
+      "Equal to zero"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-1-q017",
+    "lectureId": "dev-1",
+    "text": "The correct order of acoustic impedance (Z) between the transducer layers and the body is:",
+    "options": [
+      "Z(PZT) > Z(matching) > Z(tissue)",
+      "Z(tissue) > Z(matching) > Z(PZT)",
+      "Z(matching) > Z(PZT) > Z(tissue)",
+      "Z(PZT) > Z(tissue) > Z(matching)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-1-q018",
+    "lectureId": "dev-1",
+    "text": "The acoustic lens that focuses the beam at a fixed depth is made of:",
+    "options": [
+      "Tungsten powder",
+      "Rubberized silicone",
+      "Pure copper",
+      "Glass"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-1-q019",
+    "lectureId": "dev-1",
+    "text": "Which layer prevents external electromagnetic interference (EMI) from distorting the delicate echo signals?",
+    "options": [
+      "Matching layer (λ/4 layer)",
+      "Electrical shielding (grounding layer)",
+      "Acoustic lens (silicone)",
+      "Backing layer (damping block)"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-1-q020",
+    "lectureId": "dev-1",
+    "text": "Which part encloses all internal components to protect against mechanical shock and electrical risks to the patient and operator?",
+    "options": [
+      "Insulating plastic housing",
+      "Matching layer (λ/4)",
+      "Acoustic lens (silicone)",
+      "Backing (damping) layer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-2-q001",
+    "lectureId": "dev-2",
+    "text": "The backing layer is typically made of a resin matrix embedded with dense particles. These materials are:",
+    "options": [
+      "Silicone rubber and air",
+      "Epoxy resin and tungsten powder",
+      "Glass and distilled water",
+      "Copper wires and plastic"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-2-q002",
+    "lectureId": "dev-2",
+    "text": "The ability to distinguish two closely spaced structures along the vertical beam path, which is important in breast imaging, is called:",
+    "options": [
+      "Axial resolution",
+      "Lateral resolution",
+      "Elevational resolution",
+      "Contrast resolution"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-2-q003",
+    "lectureId": "dev-2",
+    "text": "The approximate acoustic impedance of PZT and human tissue is:",
+    "options": [
+      "PZT ≈ 30 × 10⁶ Rayls, tissue ≈ 1.5 × 10⁶ Rayls",
+      "PZT ≈ 1.5 × 10⁶ Rayls, tissue ≈ 30 × 10⁶ Rayls",
+      "PZT and tissue are both ≈ 0 Rayls",
+      "PZT ≈ 5 Rayls, tissue ≈ 500 Rayls"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-2-q004",
+    "lectureId": "dev-2",
+    "text": "Without a matching layer, about 80% of the ultrasound waves would:",
+    "options": [
+      "Enter the patient's body",
+      "Reflect back at the probe face",
+      "Turn into heat in the cable",
+      "Change into X-rays"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-2-q005",
+    "lectureId": "dev-2",
+    "text": "The scientific solution to the impedance mismatch problem is:",
+    "options": [
+      "Removing the backing layer from the probe",
+      "Placing one or two matching layers in front of the element",
+      "Leaving an air gap between the probe and skin",
+      "Making the cable of the probe longer"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-2-q006",
+    "lectureId": "dev-2",
+    "text": "The thickness of each matching layer is equal to:",
+    "options": [
+      "λ/4",
+      "λ/2",
+      "λ",
+      "2λ"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-2-q007",
+    "lectureId": "dev-2",
+    "text": "The λ/4 thickness of the matching layer results in ___ interference of the reflected waves.",
+    "options": [
+      "Destructive",
+      "Constructive",
+      "Magnetic",
+      "No"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-2-q008",
+    "lectureId": "dev-2",
+    "text": "The result of using matching layers is that they:",
+    "options": [
+      "Maximize transmission of acoustic energy into the body",
+      "Enhance the overall system sensitivity",
+      "Broaden the frequency bandwidth",
+      "All of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "dev-2-q009",
+    "lectureId": "dev-2",
+    "text": "The acoustic lens is positioned at the:",
+    "options": [
+      "Back of the probe, behind the backing layer",
+      "Front face of the transducer, touching the skin or gel",
+      "Inside the ultrasound machine",
+      "Inside the cable"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-2-q010",
+    "lectureId": "dev-2",
+    "text": "To converge sound energy onto a target depth, the acoustic lens is shaped:",
+    "options": [
+      "Convex or concave",
+      "Flat",
+      "Square",
+      "Triangular"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-2-q011",
+    "lectureId": "dev-2",
+    "text": "Capacitive micromachined ultrasonic transducers (CMUTs) are built using:",
+    "options": [
+      "Bulk PZT ceramic casting technology",
+      "Silicon micromachining (MEMS) technology",
+      "Rubber moulding by hand technology",
+      "Traditional glass blowing technology"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-2-q012",
+    "lectureId": "dev-2",
+    "text": "For transmission in a CMUT, which is applied?",
+    "options": [
+      "A DC bias voltage and an AC signal",
+      "Only mechanical pressure",
+      "Only a magnetic field",
+      "Only heat"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-2-q013",
+    "lectureId": "dev-2",
+    "text": "The fractional bandwidth offered by CMUTs is:",
+    "options": [
+      "Exceeding 100%",
+      "About 1%",
+      "Exactly 10%",
+      "Zero"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-2-q014",
+    "lectureId": "dev-2",
+    "text": "In CMUTs, integrating signal-processing electronics directly onto the same silicon chip is called:",
+    "options": [
+      "POCUS integration",
+      "CMOS integration",
+      "ALARA integration",
+      "TGC integration"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-2-q015",
+    "lectureId": "dev-2",
+    "text": "Transducers that use thin piezoelectric films (such as thin-film PZT) mounted on microscopic bending diaphragms are called:",
+    "options": [
+      "PMUTs",
+      "CMUTs",
+      "Wobbler probes",
+      "Phased arrays"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-2-q016",
+    "lectureId": "dev-2",
+    "text": "PMUTs combine the ease of MEMS manufacturing with the:",
+    "options": [
+      "High coupling efficiency of piezoelectric materials",
+      "Heavy motors of the wobbler probes",
+      "Ionizing radiation of the X-ray tubes",
+      "Strong magnetic fields of MRI scanners"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-2-q017",
+    "lectureId": "dev-2",
+    "text": "PMUTs find widespread use in:",
+    "options": [
+      "Large CT scanners in radiology rooms",
+      "Point-of-care ultrasound (POCUS) and portable devices",
+      "Conventional X-ray machines and films",
+      "MRI scanners with strong magnets"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-2-q018",
+    "lectureId": "dev-2",
+    "text": "Modern transducers with thousands of elements arranged in a two-dimensional grid are called:",
+    "options": [
+      "2D matrix array transducers",
+      "Linear array transducers",
+      "Single-element transducers",
+      "Wobbler probes"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-2-q019",
+    "lectureId": "dev-2",
+    "text": "In 2D matrix transducers, electronic steering of the beam allows:",
+    "options": [
+      "Only black-and-white 2D still images",
+      "Real-time 3D/4D imaging without mechanical movement",
+      "Imaging with ionizing X-ray radiation",
+      "Imaging only by moving a motor inside"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-2-q020",
+    "lectureId": "dev-2",
+    "text": "2D matrix transducers significantly boost diagnostic accuracy in:",
+    "options": [
+      "Cardiology and obstetrics",
+      "Dentistry and orthopedics",
+      "Dermatology",
+      "Ophthalmology"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q001",
+    "lectureId": "dev-3",
+    "text": "Modern real-time array transducers consist of:",
+    "options": [
+      "One single large round crystal",
+      "Many PZT elements arranged side-by-side",
+      "A rotating mirror and a motor",
+      "An X-ray tube and a filter"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q002",
+    "lectureId": "dev-3",
+    "text": "A typical array transducer probe houses between:",
+    "options": [
+      "1 and 5 elements",
+      "120 and 250 elements",
+      "16 and 32 elements",
+      "5000 and 10000 elements"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q003",
+    "lectureId": "dev-3",
+    "text": "Which transducer is used for vascular access and superficial structures (nerves, thyroid, breast, testes)?",
+    "options": [
+      "Linear array",
+      "Curvilinear array",
+      "Phased array",
+      "Wobbler probe"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q004",
+    "lectureId": "dev-3",
+    "text": "Linear array transducers operate at:",
+    "options": [
+      "Low frequencies (1–5 MHz)",
+      "Low to medium frequencies (2–5 MHz)",
+      "High frequencies (7.5 MHz+)",
+      "Audible frequencies (20 Hz–20 kHz)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-3-q005",
+    "lectureId": "dev-3",
+    "text": "Which transducer is used for abdominal and echo (only pericardium)?",
+    "options": [
+      "Curvilinear array",
+      "Linear array",
+      "Phased array",
+      "Matrix array"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q006",
+    "lectureId": "dev-3",
+    "text": "Curvilinear array transducers operate at:",
+    "options": [
+      "7.5 MHz+",
+      "2–5 MHz",
+      "20–20,000 Hz",
+      "100–200 MHz"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q007",
+    "lectureId": "dev-3",
+    "text": "Which transducer has a small surface area suitable for imaging between the ribs?",
+    "options": [
+      "Phased array",
+      "Linear array",
+      "Curvilinear array",
+      "Wobbler probe"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q008",
+    "lectureId": "dev-3",
+    "text": "Phased array transducers operate at:",
+    "options": [
+      "7.5 MHz+",
+      "1–5 MHz",
+      "20–20,000 Hz",
+      "50–100 MHz"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q009",
+    "lectureId": "dev-3",
+    "text": "Curvilinear and phased array transducers both have:",
+    "options": [
+      "High depth",
+      "Low depth",
+      "No depth",
+      "Only surface imaging"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q010",
+    "lectureId": "dev-3",
+    "text": "Which transducer produces a rectangular display with scan lines that remain parallel at all depths?",
+    "options": [
+      "Curvilinear array",
+      "Phased array",
+      "Linear array",
+      "Hybrid probe"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-3-q011",
+    "lectureId": "dev-3",
+    "text": "Which transducer produces a blunted sector (trapezoidal) display that expands continuously with depth?",
+    "options": [
+      "Linear array",
+      "Curvilinear array",
+      "Phased array",
+      "Hybrid probe"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q012",
+    "lectureId": "dev-3",
+    "text": "Which transducer is mainly used for echocardiography (cardiac imaging)?",
+    "options": [
+      "Phased array",
+      "Linear array",
+      "Curvilinear array",
+      "Wobbler probe"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q013",
+    "lectureId": "dev-3",
+    "text": "Curvilinear arrays are primarily used for:",
+    "options": [
+      "Deep abdominal and pelvic scanning",
+      "Superficial thyroid imaging",
+      "Dental imaging",
+      "Eye surface imaging"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q014",
+    "lectureId": "dev-3",
+    "text": "To form an effective transmit aperture, the system excites a group of adjacent elements at the same time. This active group is typically:",
+    "options": [
+      "16 to 32 elements",
+      "1 element",
+      "500 elements",
+      "All the elements"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q015",
+    "lectureId": "dev-3",
+    "text": "The wavelets from the elements of the active group interfere constructively to form a single directional wavefront according to:",
+    "options": [
+      "Doppler principle",
+      "Huygens' principle",
+      "Nyquist rule",
+      "ALARA principle"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q016",
+    "lectureId": "dev-3",
+    "text": "In beam-stepping, if Active Group 1 is elements 1–16, then Active Group 2 is elements:",
+    "options": [
+      "2–17",
+      "17–32",
+      "1–17",
+      "16–32"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q017",
+    "lectureId": "dev-3",
+    "text": "Electronic stepping builds a 2D image frame, enabling real-time scanning, in under:",
+    "options": [
+      "3 s",
+      "1/30 s",
+      "10 s",
+      "1 min"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q018",
+    "lectureId": "dev-3",
+    "text": "The ability to distinguish two adjacent structures positioned side-by-side, perpendicular to the beam axis, is called:",
+    "options": [
+      "Axial resolution",
+      "Elevational resolution",
+      "Lateral resolution",
+      "Temporal resolution"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-3-q019",
+    "lectureId": "dev-3",
+    "text": "Lateral resolution depends directly on the:",
+    "options": [
+      "Patient's age",
+      "Cable length",
+      "Beam width",
+      "Screen size"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-3-q020",
+    "lectureId": "dev-3",
+    "text": "In electronic phase delay focusing, the outer elements are fired:",
+    "options": [
+      "Slightly earlier than the inner elements",
+      "Slightly later than the inner elements",
+      "Never",
+      "Only after the image is displayed"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q021",
+    "lectureId": "dev-3",
+    "text": "The parabolic delay pattern creates a concave wavefront that:",
+    "options": [
+      "Spreads out in all directions",
+      "Stops at the skin",
+      "Converges at a specified focal depth",
+      "Turns into a magnetic field"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-3-q022",
+    "lectureId": "dev-3",
+    "text": "The frame rate is calculated by the formula:",
+    "options": [
+      "PRF × N lines × N foci",
+      "PRF / (N lines × N foci)",
+      "(N lines × N foci) / PRF",
+      "(PRF × N lines) / N foci"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q023",
+    "lectureId": "dev-3",
+    "text": "Adding transmit focal zones (N foci):",
+    "options": [
+      "Improves lateral resolution but lowers frame rate",
+      "Lowers lateral resolution but raises frame rate",
+      "Has no effect on the image",
+      "Produces ionizing radiation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q024",
+    "lectureId": "dev-3",
+    "text": "Echoes returning from deeper tissues arrive as curved wavefronts, striking the:",
+    "options": [
+      "Central elements before the outer elements",
+      "Outer elements before the central elements",
+      "Cable before the crystal",
+      "Screen before the probe"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q025",
+    "lectureId": "dev-3",
+    "text": "Electronic delay circuits hold signals from central elements until echoes reach the outer elements, to prevent phase cancellation. This is called:",
+    "options": [
+      "Apodization of elements",
+      "Subdicing of elements",
+      "Dynamic receive focusing",
+      "Wall filter setting"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-3-q026",
+    "lectureId": "dev-3",
+    "text": "Dynamic receive focusing ensures in-phase summation of signals from all depths:",
+    "options": [
+      "By lowering the frame rate",
+      "Without affecting the frame rate",
+      "By adding extra pulses",
+      "By increasing transmit power"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q027",
+    "lectureId": "dev-3",
+    "text": "Using a small receiving aperture at shallow depths and expanding it with more outer elements at deep depths, to keep the beam narrow, is called:",
+    "options": [
+      "Apodization of voltage",
+      "Beam stepping control",
+      "Dynamic aperture control",
+      "Pulse inversion method"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-3-q028",
+    "lectureId": "dev-3",
+    "text": "The f-number is calculated as:",
+    "options": [
+      "Aperture size (A) / Focal length (Z)",
+      "Focal length (Z) × Aperture size (A)",
+      "Focal length (Z) / Aperture size (A)",
+      "Aperture size (A) − Focal length (Z)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-3-q029",
+    "lectureId": "dev-3",
+    "text": "Maintaining a constant f-number:",
+    "options": [
+      "Increases the radiation dose to the patient",
+      "Stabilizes lateral resolution across the image depth",
+      "Changes the operating frequency of the probe",
+      "Produces more grating lobes in the image"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q030",
+    "lectureId": "dev-3",
+    "text": "Secondary energy beams that occur in ALL transducer types due to transverse expansion/contraction of single crystal elements are called:",
+    "options": [
+      "Side lobes",
+      "Grating lobes",
+      "Main lobes",
+      "Harmonics"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q031",
+    "lectureId": "dev-3",
+    "text": "Secondary off-axis beams that are unique to array transducers, caused by periodic element spacing, are called:",
+    "options": [
+      "Side lobes",
+      "Main lobes",
+      "Grating lobes",
+      "Harmonics"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-3-q032",
+    "lectureId": "dev-3",
+    "text": "Grating lobes place artifactual clutter inside:",
+    "options": [
+      "Fluid-filled structures (gallbladder, vessels)",
+      "Bones and calcified structures (skull)",
+      "Air inside the lungs and the bowel",
+      "The skin surface under the acoustic gel"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q033",
+    "lectureId": "dev-3",
+    "text": "Subdicing reduces the effective element spacing to:",
+    "options": [
+      "d < λ/2",
+      "d > λ",
+      "d = 5λ",
+      "d = 10λ"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q034",
+    "lectureId": "dev-3",
+    "text": "Varying the excitation voltage across the active group, with the highest voltage at the center elements and lower voltage at the outer elements, is called:",
+    "options": [
+      "Subdicing",
+      "Apodization",
+      "Beam stepping",
+      "Dynamic aperture"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q035",
+    "lectureId": "dev-3",
+    "text": "Apodization reduces the:",
+    "options": [
+      "Frame rate of the image",
+      "Side lobe and grating lobe intensity",
+      "Radiation dose to the patient",
+      "Weight of the ultrasound probe"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-3-q036",
+    "lectureId": "dev-3",
+    "text": "Tissue Harmonic Imaging (THI) isolates and receives:",
+    "options": [
+      "Harmonic frequencies (2f₀) produced within tissue",
+      "Only the fundamental frequency (f₀)",
+      "X-ray frequencies",
+      "Audible frequencies"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-3-q037",
+    "lectureId": "dev-3",
+    "text": "THI eliminates grating lobe clutter from fluid cavities because grating lobes:",
+    "options": [
+      "Are very strong and produce harmonics",
+      "Have weak energy and do not produce harmonics",
+      "Are made of X-rays",
+      "Travel only in air"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-4-q001",
+    "lectureId": "dev-4",
+    "text": "Elevational resolution refers to spatial resolution perpendicular to the 2D scan plane along the:",
+    "options": [
+      "X-axis",
+      "Z-axis",
+      "Y-axis",
+      "Time axis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-4-q002",
+    "lectureId": "dev-4",
+    "text": "To focus the beam in the elevational plane, 1D arrays use:",
+    "options": [
+      "A curved mechanical acoustic lens",
+      "A small motor inside the probe",
+      "An X-ray filter on the face",
+      "A wall filter in the machine"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-4-q003",
+    "lectureId": "dev-4",
+    "text": "Slice thickness is narrowest:",
+    "options": [
+      "Only at the fixed mechanical focal depth",
+      "At the skin surface only, under the gel",
+      "Equally at all the depths of the image",
+      "In the far field only, deep in the body"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-4-q004",
+    "lectureId": "dev-4",
+    "text": "When a thick acoustic slice includes both a fluid cavity and soft tissue at the same time, the resulting artifact is called:",
+    "options": [
+      "Colour aliasing artifact",
+      "Grating lobe artifact",
+      "Partial volume averaging artifact",
+      "Motion blurring artifact"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-4-q005",
+    "lectureId": "dev-4",
+    "text": "The partial volume averaging artifact displays:",
+    "options": [
+      "Colour wrapping in the blood vessels",
+      "False internal echoes inside anechoic fluid",
+      "A dark band across the whole image",
+      "No image at all on the screen"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-4-q006",
+    "lectureId": "dev-4",
+    "text": "The partial volume artifact can be mistaken for:",
+    "options": [
+      "A bone fracture or a dislocation",
+      "Air in the lung or the bowel",
+      "Biliary sludge or vascular thrombus",
+      "Normal skin and fat layers"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-4-q007",
+    "lectureId": "dev-4",
+    "text": "Arrays that feature 3 to 7 parallel rows of elements to enable dynamic electronic focusing in the elevational plane are called:",
+    "options": [
+      "1D linear arrays",
+      "Single-element probes",
+      "1.5D arrays",
+      "Wobbler probes"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-4-q008",
+    "lectureId": "dev-4",
+    "text": "Which array enables electronic steering and dynamic focusing in both lateral and elevational planes simultaneously?",
+    "options": [
+      "1D linear array",
+      "2D matrix array",
+      "Single-element probe",
+      "Curvilinear array"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-4-q009",
+    "lectureId": "dev-4",
+    "text": "Clinical applications requiring narrow acoustic windows include:",
+    "options": [
+      "Echocardiography and transcranial Doppler",
+      "Thyroid and breast superficial imaging",
+      "Vascular access of the arm veins",
+      "Skin and subcutaneous fat imaging"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-4-q010",
+    "lectureId": "dev-4",
+    "text": "A phased-array transducer typically consists of:",
+    "options": [
+      "1 element",
+      "2 to 4 elements",
+      "64 to 128 elements",
+      "5000 elements"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-4-q011",
+    "lectureId": "dev-4",
+    "text": "In phased arrays, beam steering is achieved:",
+    "options": [
+      "By a motor",
+      "Completely electronically",
+      "By moving the patient",
+      "By hand"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-4-q012",
+    "lectureId": "dev-4",
+    "text": "Continuously varying the delay pattern during the transmit and receive phases is called:",
+    "options": [
+      "Wall filter",
+      "Pulse inversion",
+      "Dynamic focusing",
+      "Logarithmic compression"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-4-q013",
+    "lectureId": "dev-4",
+    "text": "Through narrow acoustic windows, the phased array generates a sector image that is:",
+    "options": [
+      "Rectangular",
+      "Wedge-shaped (fan)",
+      "Circular",
+      "Square"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-4-q014",
+    "lectureId": "dev-4",
+    "text": "Because it generates a wide sector image through very narrow acoustic windows, the phased array is the modality of choice for:",
+    "options": [
+      "Adult and pediatric cardiology",
+      "Thyroid and breast imaging",
+      "Dental and jaw imaging",
+      "Skin surface imaging"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-4-q015",
+    "lectureId": "dev-4",
+    "text": "In sector scanning with phased arrays, image quality:",
+    "options": [
+      "Improves as the steering angle increases",
+      "Degrades as the steering angle increases",
+      "Is the same everywhere",
+      "Depends only on the patient's age"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-4-q016",
+    "lectureId": "dev-4",
+    "text": "The effective aperture of a steered beam is given by:",
+    "options": [
+      "Aeff = A · cos(θ)",
+      "Aeff = A · sin(θ)",
+      "Aeff = A / cos(θ)",
+      "Aeff = A · tan(θ)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-4-q017",
+    "lectureId": "dev-4",
+    "text": "When the beam is directed straight ahead (θ = 0°), the effective aperture is:",
+    "options": [
+      "Minimum",
+      "Maximum",
+      "Zero",
+      "Negative"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-4-q018",
+    "lectureId": "dev-4",
+    "text": "As the beam is steered to larger angles (θ), the result is:",
+    "options": [
+      "A narrower beam and better resolution",
+      "A wider beam and degraded lateral resolution",
+      "No change in the image",
+      "A colour image"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-4-q019",
+    "lectureId": "dev-4",
+    "text": "Echoes returning from periphery angles have reduced sensitivity, requiring:",
+    "options": [
+      "Steeper TGC amplification",
+      "Turning off the probe",
+      "Lower PRF",
+      "Removing the gel"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-4-q020",
+    "lectureId": "dev-4",
+    "text": "In sector scanning with phased arrays, the line density is:",
+    "options": [
+      "Low in the near field and high in the far field",
+      "Equal everywhere",
+      "High in the near field and low in the far field",
+      "Zero everywhere"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-4-q021",
+    "lectureId": "dev-4",
+    "text": "In Phased-array Transducers, Grating Lobes Occur When The Center-to-center Element Spacing (d) Satisfies Which Of The Following Conditions?",
+    "options": [
+      "D < λ / 4",
+      "D = λ",
+      "λ / 2",
+      "D = 2λ"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-4-q022",
+    "lectureId": "dev-4",
+    "text": "High-reflectivity structures in the path of a grating lobe generate:",
+    "options": [
+      "Ghost images and acoustic clutter",
+      "Acoustic shadowing only",
+      "Colour aliasing in vessels",
+      "Posterior enhancement only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-4-q023",
+    "lectureId": "dev-4",
+    "text": "Grating lobe artifacts fill heart chambers and blood vessels with low-level echoes, reducing the:",
+    "options": [
+      "Temporal resolution",
+      "Contrast resolution",
+      "Axial resolution",
+      "Penetration depth"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-4-q024",
+    "lectureId": "dev-4",
+    "text": "Cutting elements into smaller sub-elements that are electrically wired together is called:",
+    "options": [
+      "Subdicing",
+      "Apodization",
+      "Harmonic imaging",
+      "Beam stepping"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q001",
+    "lectureId": "dev-5",
+    "text": "Beam stepping (moving side-to-side) is best for:",
+    "options": [
+      "Looking through narrow spaces",
+      "Seeing through bone",
+      "Sharp near-field detail",
+      "Colour Doppler"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-5-q002",
+    "lectureId": "dev-5",
+    "text": "Tilting the ultrasound beam left or right from a fixed spot using tiny electronic time delays is called:",
+    "options": [
+      "Beam stepping",
+      "Apodization",
+      "Beam steering",
+      "Subdicing"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-5-q003",
+    "lectureId": "dev-5",
+    "text": "Beam steering (angling the beam) is best for:",
+    "options": [
+      "Looking through narrow spaces",
+      "Sharp near-field detail",
+      "Bone imaging",
+      "Producing a rectangular image"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q004",
+    "lectureId": "dev-5",
+    "text": "A probe that steps across the surface AND angles the outer beams outward at the same time produces a:",
+    "options": [
+      "Wide trapezoidal image",
+      "Rectangular image",
+      "Circular image",
+      "Colour image"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q005",
+    "lectureId": "dev-5",
+    "text": "The wide view through narrow windows of the hybrid probe is ideal for looking:",
+    "options": [
+      "Through bone",
+      "Between the ribs or around bowel gas",
+      "Inside metal implants",
+      "Through air-filled lungs"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q006",
+    "lectureId": "dev-5",
+    "text": "Angled beams hitting curved structures (like the diaphragm) from multiple angles to make borders clearer is called:",
+    "options": [
+      "Apodization",
+      "Logarithmic compression",
+      "Pulse inversion",
+      "Spatial compounding"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "dev-5-q007",
+    "lectureId": "dev-5",
+    "text": "The main limitation of steering the beam at extreme angles in hybrid probes is:",
+    "options": [
+      "Grating lobes",
+      "Ionizing radiation",
+      "Heavy weight",
+      "Partial volume"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q008",
+    "lectureId": "dev-5",
+    "text": "Which probe gives a sector image with a tiny footprint but poor near-field width?",
+    "options": [
+      "Pure linear (stepping only)",
+      "Pure phased (steering only)",
+      "Hybrid (stepping + steering)",
+      "Wobbler (mechanically swept)"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q009",
+    "lectureId": "dev-5",
+    "text": "Pure linear (stepping only) probes give:",
+    "options": [
+      "A sector image with a wide deep view",
+      "A rectangular image with a narrow deep view",
+      "A circular image",
+      "A 4D image"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q010",
+    "lectureId": "dev-5",
+    "text": "3D ultrasound adds ___ to the 2D image to build a voxel volume.",
+    "options": [
+      "Time (live motion)",
+      "Colour (flow maps)",
+      "Slice thickness (elevation)",
+      "Sound (audible)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-5-q011",
+    "lectureId": "dev-5",
+    "text": "Standard 2D shows a flat slice, and 3D adds slice thickness to build a volume. 4D ultrasound adds ___ to show live, moving 3D video in real time.",
+    "options": [
+      "Colour",
+      "Time",
+      "Weight",
+      "Radiation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q012",
+    "lectureId": "dev-5",
+    "text": "A probe that uses a standard 1D array moved back and forth by a tiny motor inside the probe is called:",
+    "options": [
+      "2D matrix array probe",
+      "Mechanically swept (wobbler) probe",
+      "Freehand 3D (sensor) probe",
+      "Pure linear array probe"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q013",
+    "lectureId": "dev-5",
+    "text": "The mechanically swept (wobbler) probe is common in:",
+    "options": [
+      "OB/GYN",
+      "Dentistry",
+      "Orthopedics",
+      "Cardiology"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q014",
+    "lectureId": "dev-5",
+    "text": "In the wobbler probe, the 4D frame rate is:",
+    "options": [
+      "Very high, with no moving parts",
+      "Moderate, limited by motor speed",
+      "Zero",
+      "Unlimited"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q015",
+    "lectureId": "dev-5",
+    "text": "Compared with the 2D matrix array probe, the wobbler probe is:",
+    "options": [
+      "Larger and heavier (contains a motor)",
+      "Smaller and lighter (no motor)",
+      "Exactly the same in size",
+      "Made of glass and water"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q016",
+    "lectureId": "dev-5",
+    "text": "The 2D matrix array probe steers a ___ beam electronically with no moving parts.",
+    "options": [
+      "Circular",
+      "Pyramid-shaped",
+      "Flat",
+      "Linear"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q017",
+    "lectureId": "dev-5",
+    "text": "The 2D matrix array probe has a ___ 4D frame rate and is mainly used for:",
+    "options": [
+      "Very high; adult and fetal echocardiography",
+      "Moderate; OB/GYN and pelvic scans",
+      "Zero; it has no clinical use",
+      "Very low; dental and jaw imaging"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q018",
+    "lectureId": "dev-5",
+    "text": "A regular 2D probe attached to a magnetic or optical position sensor, swept manually across the skin, is used in:",
+    "options": [
+      "Freehand 3D imaging",
+      "Wobbler imaging",
+      "Colour Doppler",
+      "Pulse inversion"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q019",
+    "lectureId": "dev-5",
+    "text": "Displaying three perpendicular planes (axial, sagittal, coronal) on the screen at the same time is called:",
+    "options": [
+      "Surface rendering (3D)",
+      "Multiplanar reformation (MPR)",
+      "Spatial compounding",
+      "Apodization of elements"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q020",
+    "lectureId": "dev-5",
+    "text": "Multiplanar reformation (MPR) is very useful for:",
+    "options": [
+      "Measuring the patient's blood pressure",
+      "Checking uterine anomalies or localizing tumors",
+      "Removing electronic noise from images",
+      "Heating the tissue for treatment"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q021",
+    "lectureId": "dev-5",
+    "text": "Seeing a baby's face in amniotic fluid is an example of:",
+    "options": [
+      "Surface and volume rendering",
+      "Multiplanar reformation",
+      "Pulse inversion",
+      "Wall filter"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q022",
+    "lectureId": "dev-5",
+    "text": "Capturing fetal swallowing or heart valves opening without motion blur is done by:",
+    "options": [
+      "Multiplanar reformation",
+      "Freehand 3D imaging",
+      "4D real-time motion",
+      "Standard 2D imaging"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-5-q023",
+    "lectureId": "dev-5",
+    "text": "Sound travels through soft tissue at about:",
+    "options": [
+      "343 m/s",
+      "1540 m/s",
+      "330 m/s",
+      "300,000,000 m/s"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q024",
+    "lectureId": "dev-5",
+    "text": "Sending ONE wide transmit pulse and listening for 2, 4 or more narrow receive lines at the same time is called:",
+    "options": [
+      "Parallel receive beamforming",
+      "Pulse inversion technique",
+      "Apodization of elements",
+      "Wall filtering of signals"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q025",
+    "lectureId": "dev-5",
+    "text": "Which is a time-saving technique that increases the frame rate?",
+    "options": [
+      "Adding more transmit focal zones",
+      "Reducing line density or field of view",
+      "Increasing the imaging depth",
+      "Increasing the packet size"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q026",
+    "lectureId": "dev-5",
+    "text": "Plane-wave / diverging-wave imaging fires broad, unfocused waves to obtain:",
+    "options": [
+      "Ionizing radiation",
+      "Better colour",
+      "Ultra-high frame rates",
+      "Heavier probes"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-5-q027",
+    "lectureId": "dev-5",
+    "text": "Increasing the frame rate (via parallel beamforming or lower line density) slightly reduces:",
+    "options": [
+      "Probe weight and cable length",
+      "Patient age",
+      "Lateral resolution and SNR",
+      "Gel quantity"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-5-q028",
+    "lectureId": "dev-5",
+    "text": "When imaging fast-moving targets such as the heart or fetus, the priority is:",
+    "options": [
+      "Low frame rate",
+      "High frame rate",
+      "Turning off TGC",
+      "A higher wall filter"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q029",
+    "lectureId": "dev-5",
+    "text": "For stationary targets (liver cyst, thyroid nodule), the priority is:",
+    "options": [
+      "High detail (line density / focus)",
+      "High frame rate (fast video)",
+      "Low detail with few lines",
+      "No focusing at all"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-5-q030",
+    "lectureId": "dev-5",
+    "text": "During front-end preamplification, protecting the Signal-to-Noise Ratio (SNR) is crucial because:",
+    "options": [
+      "It increases radiation",
+      "It changes the frequency",
+      "Early noise cannot be fixed later",
+      "It cools the probe"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-5-q031",
+    "lectureId": "dev-5",
+    "text": "The control that uniformly brightens or darkens the ENTIRE image equally across all depths is:",
+    "options": [
+      "TGC",
+      "Overall gain",
+      "Wall filter",
+      "Packet size"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q032",
+    "lectureId": "dev-5",
+    "text": "Too much overall gain creates:",
+    "options": [
+      "A dim image hiding structures",
+      "A grainy image with poor contrast",
+      "A colour image of the blood",
+      "No image at all on the screen"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-5-q033",
+    "lectureId": "dev-5",
+    "text": "The control that amplifies deep echoes more than shallow echoes is:",
+    "options": [
+      "Overall gain control",
+      "Wall filter control",
+      "Time Gain Compensation (TGC)",
+      "Bit depth control"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-5-q034",
+    "lectureId": "dev-5",
+    "text": "TGC automatically increases amplification for later echoes, where the depth is:",
+    "options": [
+      "z = 2c·t",
+      "z = c·t / 2",
+      "z = c / t",
+      "z = t / 2c"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q001",
+    "lectureId": "dev-6",
+    "text": "The amount of electrical energy sent to the ultrasound probe to create sound waves is called:",
+    "options": [
+      "Overall gain (receiver)",
+      "Transmit power (power output)",
+      "Frame rate (frames/s)",
+      "Dynamic range (dB)"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q002",
+    "lectureId": "dev-6",
+    "text": "Increasing transmit power helps to:",
+    "options": [
+      "Remove the electronic noise completely",
+      "Reduce the exposure of the patient",
+      "See deep organs and scan larger patients",
+      "Make the image colourful and bright"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-6-q003",
+    "lectureId": "dev-6",
+    "text": "The Thermal Index (TI) indicates the risk of:",
+    "options": [
+      "Tissue heating",
+      "Cavitation",
+      "Aliasing",
+      "Image colour change"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q004",
+    "lectureId": "dev-6",
+    "text": "The safety number that shows the risk of tiny gas bubbles popping (cavitation) is the:",
+    "options": [
+      "Mechanical Index (MI)",
+      "Thermal Index (TI)",
+      "f-number",
+      "Frame rate"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q005",
+    "lectureId": "dev-6",
+    "text": "Increasing transmit power does not fix electronic noise because the noise comes mostly from the:",
+    "options": [
+      "Patient",
+      "Acoustic gel",
+      "Machine's receiver",
+      "Room lights"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-6-q006",
+    "lectureId": "dev-6",
+    "text": "ALARA stands for:",
+    "options": [
+      "As Low As Reasonably Achievable",
+      "As Large As Really Allowed",
+      "Always Look At Real Anatomy",
+      "Adjust Lights And Radiation Always"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q007",
+    "lectureId": "dev-6",
+    "text": "According to ALARA, before increasing transmit power you should first adjust the:",
+    "options": [
+      "Receiver controls (gain, TGC, focal zone, frequency)",
+      "Position of the patient on the bed only",
+      "Length of the probe cable and its colour",
+      "Temperature and lights of the scanning room"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q008",
+    "lectureId": "dev-6",
+    "text": "The ALARA principle is especially important during sensitive exams such as:",
+    "options": [
+      "Adult knee and hip scans",
+      "Shoulder and elbow scans",
+      "Pregnancy, newborn and eye scans",
+      "Hand and finger scans"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-6-q009",
+    "lectureId": "dev-6",
+    "text": "As sound travels deeper into the body, it naturally loses strength due to absorption and scattering. This is called:",
+    "options": [
+      "Attenuation",
+      "Aliasing",
+      "Amplification",
+      "Apodization"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q010",
+    "lectureId": "dev-6",
+    "text": "TGC is also called:",
+    "options": [
+      "Overall gain control",
+      "Wall filter control",
+      "Depth-gain compensation",
+      "Packet size control"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-6-q011",
+    "lectureId": "dev-6",
+    "text": "On the ultrasound console, the top TGC sliders control the:",
+    "options": [
+      "Deep depths",
+      "Shallow depths",
+      "Colour",
+      "Sound volume"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q012",
+    "lectureId": "dev-6",
+    "text": "If the TGC sliders are set too low, the image shows:",
+    "options": [
+      "A dark horizontal band",
+      "A bright noisy band",
+      "Colour wrapping",
+      "A 3D image"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q013",
+    "lectureId": "dev-6",
+    "text": "If the TGC sliders are set too high, the image shows:",
+    "options": [
+      "A bright, noisy band",
+      "A dark horizontal band",
+      "A rectangular image",
+      "No change"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q014",
+    "lectureId": "dev-6",
+    "text": "TGC cannot fix the dark shadows behind gallstones or bone because:",
+    "options": [
+      "They are too bright on the screen",
+      "The probe is too cold to scan them",
+      "No sound passes through them to amplify",
+      "They produce colour signals only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-6-q015",
+    "lectureId": "dev-6",
+    "text": "The range of returning echo strengths and the range seen by the human eye are, respectively:",
+    "options": [
+      "40–60 dB and 80–100+ dB",
+      "1–2 dB and 3–4 dB",
+      "80–100+ dB and 40–60 dB",
+      "500 dB and 1000 dB"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-6-q016",
+    "lectureId": "dev-6",
+    "text": "Squeezing the wide range of echoes into a smaller greyscale range without losing faint details is called:",
+    "options": [
+      "Logarithmic compression",
+      "Wall filter",
+      "Beam steering",
+      "Pulse inversion"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q017",
+    "lectureId": "dev-6",
+    "text": "A wide dynamic range shows many shades of grey, creating:",
+    "options": [
+      "A sharp black-and-white image (high contrast)",
+      "A soft, low-contrast image (good for the liver)",
+      "A colour image that shows the blood flow",
+      "No image at all on the screen"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q018",
+    "lectureId": "dev-6",
+    "text": "A dynamic range that uses fewer grey shades and produces a sharp, high-contrast (black-and-white) image is called:",
+    "options": [
+      "Wide dynamic range",
+      "Narrow dynamic range",
+      "Logarithmic range",
+      "Doppler range"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q019",
+    "lectureId": "dev-6",
+    "text": "The two steps of Analogue-to-Digital Conversion (ADC) are:",
+    "options": [
+      "Sampling and quantization",
+      "Stepping and steering",
+      "Heating and cooling",
+      "Gain and TGC"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q020",
+    "lectureId": "dev-6",
+    "text": "According to the Nyquist rule, the sampling rate must be:",
+    "options": [
+      "More than twice the highest frequency",
+      "Half the lowest frequency",
+      "Equal to zero",
+      "Less than 1 Hz"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q021",
+    "lectureId": "dev-6",
+    "text": "A higher bit depth (e.g., 10–14+ bits) gives:",
+    "options": [
+      "A higher radiation dose",
+      "Smoother greyscale transitions",
+      "A heavier probe",
+      "A lower frequency"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q022",
+    "lectureId": "dev-6",
+    "text": "If a probe sends a fundamental frequency of 3 MHz, the second harmonic (2f₀) is:",
+    "options": [
+      "1 MHz",
+      "6 MHz",
+      "3 MHz",
+      "12 MHz"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q023",
+    "lectureId": "dev-6",
+    "text": "Tissue harmonic imaging shows less near-field haze because:",
+    "options": [
+      "Harmonics are strongest at the skin",
+      "The gel removes the haze",
+      "Very few harmonics exist right under the skin",
+      "The probe is cooled"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-6-q024",
+    "lectureId": "dev-6",
+    "text": "THI gives better lateral resolution because harmonics form only in the:",
+    "options": [
+      "Strongest central core of the beam",
+      "Weak outer side lobes",
+      "Backing layer of the probe",
+      "Cable of the transducer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q025",
+    "lectureId": "dev-6",
+    "text": "Sending two opposite (inverted) pulses and adding their echoes, so the original f₀ cancels out and pure harmonic signals remain, is called:",
+    "options": [
+      "Pulse inversion technique",
+      "Apodization",
+      "Subdicing",
+      "Spatial compounding"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q026",
+    "lectureId": "dev-6",
+    "text": "The clinical trade-off of tissue harmonic imaging is:",
+    "options": [
+      "Production of ionizing radiation",
+      "Colour aliasing in all vessels",
+      "Slightly reduced maximum penetration",
+      "A much heavier ultrasound probe"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-6-q027",
+    "lectureId": "dev-6",
+    "text": "Colour flow imaging (colour Doppler) measures:",
+    "options": [
+      "Bone density and calcium content of bones",
+      "Blood flow speed and direction relative to the probe",
+      "Tissue temperature during the scanning",
+      "Organ weight and size in kilograms"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q028",
+    "lectureId": "dev-6",
+    "text": "The best beam angle for B-mode tissue imaging is:",
+    "options": [
+      "0° (parallel)",
+      "90° (perpendicular)",
+      "45°",
+      "180°"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q029",
+    "lectureId": "dev-6",
+    "text": "The best beam angle for colour Doppler is:",
+    "options": [
+      "0°–60° (aligned with flow)",
+      "Exactly 90°",
+      "85°–95°",
+      "Any angle gives the same signal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q030",
+    "lectureId": "dev-6",
+    "text": "If the beam hits the blood vessel at 90° in colour Doppler:",
+    "options": [
+      "Maximum flow will be shown",
+      "No flow will be detected",
+      "Only red colour will appear",
+      "Only blue colour will appear"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q031",
+    "lectureId": "dev-6",
+    "text": "According to the 'BART' rule:",
+    "options": [
+      "Blue Toward, Red Away",
+      "Bright And Red Tissue",
+      "Blue Away, Red Toward",
+      "Blood Always Runs Toward"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "dev-6-q032",
+    "lectureId": "dev-6",
+    "text": "The control that blocks low-speed, high-strength signals caused by moving vessel walls or breathing is the:",
+    "options": [
+      "Overall gain",
+      "Wall filter",
+      "TGC",
+      "Bit depth"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q033",
+    "lectureId": "dev-6",
+    "text": "Setting the wall filter too high will:",
+    "options": [
+      "Cause aliasing",
+      "Erase slow blood flow",
+      "Increase the frame rate",
+      "Change the probe frequency"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q034",
+    "lectureId": "dev-6",
+    "text": "A higher packet size (ensemble length) gives:",
+    "options": [
+      "More accurate colour but a slower frame rate",
+      "Less accurate colour but a faster frame rate",
+      "No colour at all",
+      "A black-and-white image"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q035",
+    "lectureId": "dev-6",
+    "text": "In colour Doppler, the pulse repetition frequency (PRF) sets the:",
+    "options": [
+      "Weight of the probe",
+      "Speed limit (Nyquist limit)",
+      "Radiation dose given",
+      "Thickness of the gel"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q036",
+    "lectureId": "dev-6",
+    "text": "Aliasing in colour Doppler occurs when:",
+    "options": [
+      "Blood moves faster than the Nyquist limit",
+      "Blood stops moving in the vessel",
+      "The probe is turned off by mistake",
+      "The gel layer is too thick on skin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q037",
+    "lectureId": "dev-6",
+    "text": "When blood moves faster than the Nyquist limit, the colour wraps around and shows the wrong direction. This artifact is called:",
+    "options": [
+      "Aliasing",
+      "Shadowing",
+      "Enhancement",
+      "Partial volume"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q038",
+    "lectureId": "dev-6",
+    "text": "Aliasing can be fixed by:",
+    "options": [
+      "Decreasing PRF or using a higher-frequency probe",
+      "Increasing PRF or using a lower-frequency probe",
+      "Turning off the colour",
+      "Adding more gel"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "dev-6-q039",
+    "lectureId": "dev-6",
+    "text": "Which is a common artifact of B-mode tissue imaging?",
+    "options": [
+      "Acoustic shadowing",
+      "Aliasing",
+      "Motion flash",
+      "Colour wrapping"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "dev-6-q040",
+    "lectureId": "dev-6",
+    "text": "Which is a common artifact or limit of colour flow imaging?",
+    "options": [
+      "Aliasing (low PRF)",
+      "Acoustic shadowing",
+      "Posterior enhancement",
+      "Attenuation"
+    ],
+    "correct": 0
+  }
+]

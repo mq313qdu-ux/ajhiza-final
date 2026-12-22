@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dev-1",
+    "title": "Basic Concept & The Piezoelectric Effect",
+    "label": "المحاضرة 1",
+    "section": "مرشحات الأجهزة",
+    "order": 1,
+    "icon": "📘"
+  },
+  {
+    "id": "dev-2",
+    "title": "Core Components of the Ultrasound Transducer & Developments",
+    "label": "المحاضرة 2",
+    "section": "مرشحات الأجهزة",
+    "order": 2,
+    "icon": "📗"
+  },
+  {
+    "id": "dev-3",
+    "title": "Diagnostic Ultrasound Transducers, Beam Control, and Spatial Resolution",
+    "label": "المحاضرة 3",
+    "section": "مرشحات الأجهزة",
+    "order": 3,
+    "icon": "📙"
+  },
+  {
+    "id": "dev-4",
+    "title": "Elevational Resolution, Phased-Array Transducers, and Image Quality",
+    "label": "المحاضرة 4",
+    "section": "مرشحات الأجهزة",
+    "order": 4,
+    "icon": "📕"
+  },
+  {
+    "id": "dev-5",
+    "title": "Hybrid Transducers, 3D/4D, Frame Rate & Signal Amplification",
+    "label": "المحاضرة 5",
+    "section": "مرشحات الأجهزة",
+    "order": 5,
+    "icon": "📔"
+  },
+  {
+    "id": "dev-6",
+    "title": "Acoustic Output, Signal Processing & Advanced Modes",
+    "label": "المحاضرة 6",
+    "section": "مرشحات الأجهزة",
+    "order": 6,
+    "icon": "📓"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "id": "ajhiza-final",
+  "name": "فاينل الأجهزة",
+  "platformTitle": "منصة QDU للاختبار التفاعلي",
+  "author": "مقتدى الكناني",
+  "contentVersion": "ajhiza-final-1",
+  "enrichmentFiles": [
+    "enrichment.json"
+  ]
+}
